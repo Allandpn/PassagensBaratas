@@ -1,14 +1,14 @@
 {
-  "origem": "FLN",
-  "destinos": ["THE"],
-  "destinos_vaidepromo": ["THE"],
-  "destinos_passagenspromo": ["THE"],
+  "origem": "CWB",
+  "destinos": ["PHB"],
+  "destinos_vaidepromo": ["PHB"],
+  "destinos_passagenspromo": ["PHB"],
   "max_idas_passagenspromo": 3,
   "timeout_pp_seg": 90,
   "titulo_destino": "Piauí",
 
   "nomes": {
-    "FLN": "Florianópolis",
+    "CWB": "Curitiba",
     "THE": "Teresina",
     "PHB": "Parnaiba"
   },
@@ -17,22 +17,22 @@
     "ativo": true,
     "categorias": ["promocoes-passagens-aereas"],
     "paginas": 1,
-    "termos_origem": ["florianópolis", "floripa", "FLN"],
-    "termos_destino": ["teresina", "parnaíba", "parnaiba", "piauí", "piaui", "THE", "PHB"]
+    "termos_origem": ["curitiba", "CWB"],
+    "termos_destino": ["parnaíba", "parnaiba", "piauí", "piaui", "PHB"]
   },
 
   "periodos": [
     {
-      "ida": { "de": "2026-11-21", "ate": "2026-11-22" },
-      "volta": { "de": "2026-12-05", "ate": "2026-12-06" }
+      "ida": { "de": "2027-06-21", "ate": "2027-07-22" },
+      "volta": { "de": "2027-06-05", "ate": "2027-07-06" }
     },
     {
-      "ida": { "de": "2026-11-28", "ate": "2026-11-29" },
-      "volta": { "de": "2026-12-12", "ate": "2026-12-13" }
+      "ida": { "de": "2027-06-28", "ate": "2027-07-29" },
+      "volta": { "de": "2027-06-12", "ate": "2027-07-13" }
     },
     {
-      "ida": { "de": "2026-12-05", "ate": "2026-12-06" },
-      "volta": { "de": "2026-12-19", "ate": "2026-12-20" }
+      "ida": { "de": "2027-06-05", "ate": "2027-07-06" },
+      "volta": { "de": "2027-06-19", "ate": "2027-07-20" }
     }
   ],
 
@@ -46,9 +46,9 @@
   "base_preco": "tarifa",
 
   "alvos": {
-    "jackpot": 1400,
-    "alerta": 1600,
-    "aviso": 1700
+    "jackpot": 1200,
+    "alerta": 1400,
+    "aviso": 1600
   },
 
   "degraus_preco": [800, 900, 1000, 1200, 1500, 1700],
